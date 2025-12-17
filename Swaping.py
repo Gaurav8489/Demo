@@ -1,0 +1,11 @@
+a=5;
+b=4;
+print("Before Swaping");
+print("A=",a);
+print("B=",b);
+a=a+b;
+b=a-b;
+a=a-b;
+print("After Swaping");
+print("A=",a);
+print("B=",b);
